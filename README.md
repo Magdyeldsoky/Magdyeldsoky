@@ -1,6 +1,6 @@
 # Hi, I'm Magdy Eldsoky
 
-**Final-year Electronics & Communications Engineering student | Electrical design + front-end development**
+**Final-year Electronics & Communications Engineering student | Electrical design + front-end development**<br>
 Based in Menoufia, Egypt. Open to freelance work.
 
 I design building electrical systems and I build clean, fast websites. I like work where careful engineering meets a polished result.
